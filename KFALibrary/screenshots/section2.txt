@@ -1,0 +1,20 @@
+=== Section B: Inheritance & Interfaces ===
+[9780132350884] Clean Code by Robert Martin — Rs 850.00 (Available) [Total Books: 6]
+  Lending period: 14 days
+Renewing book by 7 day(s).
+  Renewed (extra 7 days). New lending period: 14 days
+
+[9780000000011] Java Magazine by Jan 2024 — Rs 120.00 (Available) [Issue #24]
+  Lending period: 7 days
+
+[9780000000022] Inception by Christopher Nolan — Rs 250.00 (Available) [Duration: 148 min]
+  Lending period: 5 days
+Renewing DVD by 7 day(s).
+  Renewed (extra 7 days). New lending period: 5 days
+
+[9780134685991] Effective Java by Joshua Bloch — Rs 950.00 (Available) [Total Books: 6]
+  Lending period: 14 days
+Renewing book by 7 day(s).
+  Renewed (extra 7 days). New lending period: 14 days
+
+
